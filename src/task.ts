@@ -601,9 +601,9 @@ class Task {
 			await delay(1000);
 		}
 
-		if (!this.core.miningBlock) {
-			await this.createMiningBlock();
-		}
+		// if (!this.core.miningBlock) {
+		await this.createMiningBlock();
+		// }
 		let miningBlock = this.core.miningBlock;
 
 		this.addCoinBase(address);
